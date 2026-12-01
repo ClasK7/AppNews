@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reproductor de Video"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/uteq_green_dark"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Contenedor del video embedido -->
+    <WebView
+        android:id="@+id/webViewVideo"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:background="#000000" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Si el video marca un error o no carga, Youtube no permite incrustarlo. Usa el botón de abajo."
+        android:textColor="@color/text_gray"
+        android:textSize="12sp"
+        android:layout_marginTop="12dp"
+        android:gravity="center" />
+
+    <Button
+        android:id="@+id/btnOpenYoutube"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir Externamente en YouTube"
+        android:textColor="@color/uteq_green_dark"
+        android:background="@drawable/bg_button_header"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
